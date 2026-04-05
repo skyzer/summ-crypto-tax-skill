@@ -4,6 +4,8 @@ A skill file that teaches [Claude Code](https://docs.anthropic.com/en/docs/claud
 
 Built for crypto holders doing their own taxes and accountants working with DeFi-active clients.
 
+<img width="1024" height="412" alt="image" src="https://github.com/user-attachments/assets/a452249f-5ef5-44c3-bd2d-33c2b79fc2c2" />
+
 ## What this does
 
 Instead of clicking through thousands of transactions in the Summ UI one by one, Claude Code uses the API to:
